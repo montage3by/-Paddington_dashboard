@@ -1,4 +1,5 @@
 import type { CampaignRow, LeadRow } from "@/lib/types";
+import { GOOGLE_ADS_DAILY, PAUSED_ON_2026_11_25 } from "./googleAdsDaily";
 
 /**
  * Static report data for Paddington Park ELC — Google Ads. This is the
@@ -40,17 +41,12 @@ import type { CampaignRow, LeadRow } from "@/lib/types";
  * subtracting a one-day (11 Oct) estimate taken from the 6–11 Oct
  * window's daily average. Treat all three Oct windows as rougher
  * estimates than the Aug/Sep windows, which came from direct
- * non-overlapping screenshots. The 3–8 Nov window comes from a 1–8 Nov
- * screenshot minus a two-day (1–2 Nov) estimate taken from the
- * 26 Oct–2 Nov window's daily average (Summer Camp | Indoor Preschool
- * backed out from the account-total gap first, as above). The 9–15 Nov
- * window comes from an 8–15 Nov screenshot minus a one-day (8 Nov)
- * estimate taken from the 3–8 Nov window's daily average. The 16–25 Nov
- * window comes from a 15–25 Nov screenshot minus a one-day (15 Nov)
- * estimate taken from the 9–15 Nov window's daily average (Summer Camp |
- * Indoor Preschool backed out from the account-total gap: 36 impressions,
- * 1 click, 1.95 AED). It replaces an earlier 16–19 Nov window that ended on
- * a partial day.
+ * non-overlapping screenshots. From 3 Nov onward the campaign rows are
+ * exact daily figures pulled from the Google Ads API through Windsor.ai
+ * (src/data/googleAdsDaily.ts), not screenshot windows; they replaced the
+ * earlier screenshot-derived 3–8, 9–15 and 16–25 Nov estimates on 30 Nov.
+ * Generic Dubai, Age Specific and both Summer Camp campaigns were paused on
+ * 25 Nov; PPD | Search | Winter Camp started that day.
  *
  * Lead rows: exact per-row dates from CRM exports for 20 Aug onward,
  * filtered to Google Ads (utm_source=google&utm_medium=cpc, attributed
@@ -70,7 +66,7 @@ import type { CampaignRow, LeadRow } from "@/lib/types";
 
 export const REPORT_CURRENCY = "AED";
 export const DATA_MIN_DATE = "2026-08-01";
-export const DATA_MAX_DATE = "2026-11-25";
+export const DATA_MAX_DATE = "2026-11-29";
 
 function datesBetween(start: string, end: string): string[] {
   const dates: string[] = [];
@@ -110,9 +106,6 @@ const windowOct2 = datesBetween("2026-10-06", "2026-10-11"); // derived totals f
 const windowOct3 = datesBetween("2026-10-12", "2026-10-18"); // derived totals for 12–18 Oct (see header note)
 const windowOct4 = datesBetween("2026-10-19", "2026-10-25"); // derived totals for 19–25 Oct (see header note)
 const windowOct5 = datesBetween("2026-10-26", "2026-11-02"); // derived totals for 26 Oct–2 Nov (see header note)
-const windowNov1 = datesBetween("2026-11-03", "2026-11-08"); // derived totals for 3–8 Nov (see header note)
-const windowNov2 = datesBetween("2026-11-09", "2026-11-15"); // derived totals for 9–15 Nov (see header note)
-const windowNov3 = datesBetween("2026-11-16", "2026-11-25"); // derived totals for 16–25 Nov (see header note)
 
 const CAMPAIGN = {
   genericDubai: "PPD | Search | Generic Dubai",
@@ -124,10 +117,30 @@ const CAMPAIGN = {
   premium: "PPD | Search | Premium Communities",
   summerCampAges: "PPD | Summer Camp | Ages 1-5",
   summerCampIndoor: "PPD | Summer Camp | Indoor Preschool",
+  winterCamp: "PPD | Search | Winter Camp",
   youtube: "Youtube Shorts",
   gbp: "GBP / прямые Google",
   unknown: "Не определено",
 };
+
+function dailyRows(): CampaignRow[] {
+  const rows: CampaignRow[] = [];
+  for (const [date, entries] of Object.entries(GOOGLE_ADS_DAILY)) {
+    for (const [key, cost, clicks, impressions] of entries) {
+      const paused = date === "2026-11-25" && PAUSED_ON_2026_11_25.includes(key);
+      rows.push({
+        date,
+        campaign: CAMPAIGN[key as keyof typeof CAMPAIGN],
+        status: paused ? "Пауза" : "Активна",
+        impressions,
+        clicks,
+        cost,
+        conversions: 0,
+      });
+    }
+  }
+  return rows;
+}
 
 export const campaignRows: CampaignRow[] = [
   // 1–20 Aug (pre-aggregated report totals)
@@ -232,35 +245,8 @@ export const campaignRows: CampaignRow[] = [
   ...spread(CAMPAIGN.summerCampAges, "Активна", { impressions: 6.49, clicks: 0, cost: 0 }, windowOct5),
   ...spread(CAMPAIGN.summerCampIndoor, "Активна", { impressions: 125.20, clicks: 3.26, cost: 8.69 }, windowOct5),
 
-  ...spread(CAMPAIGN.ageSpecific, "Активна", { impressions: 414.32, clicks: 17.75, cost: 142.04 }, windowNov1),
-  ...spread(CAMPAIGN.brand, "Активна", { impressions: 103.75, clicks: 25.48, cost: 20.40 }, windowNov1),
-  ...spread(CAMPAIGN.eyfs, "Активна", { impressions: 542.83, clicks: 38.43, cost: 89.04 }, windowNov1),
-  ...spread(CAMPAIGN.genericDubai, "Активна", { impressions: 368.48, clicks: 13.82, cost: 398.44 }, windowNov1),
-  ...spread(CAMPAIGN.locationCore, "Активна", { impressions: 353.19, clicks: 43.58, cost: 165.94 }, windowNov1),
-  ...spread(CAMPAIGN.nearMe, "Активна", { impressions: 1237.87, clicks: 45.40, cost: 114.49 }, windowNov1),
-  ...spread(CAMPAIGN.premium, "Активна", { impressions: 195.48, clicks: 3.36, cost: 18.59 }, windowNov1),
-  ...spread(CAMPAIGN.summerCampAges, "Активна", { impressions: 8.38, clicks: 0, cost: 0 }, windowNov1),
-  ...spread(CAMPAIGN.summerCampIndoor, "Активна", { impressions: 82.70, clicks: 2.19, cost: 6.60 }, windowNov1),
-
-  ...spread(CAMPAIGN.ageSpecific, "Активна", { impressions: 310.95, clicks: 17.04, cost: 168.32 }, windowNov2),
-  ...spread(CAMPAIGN.brand, "Активна", { impressions: 130.71, clicks: 37.75, cost: 30.72 }, windowNov2),
-  ...spread(CAMPAIGN.eyfs, "Активна", { impressions: 897.53, clicks: 45.59, cost: 107.21 }, windowNov2),
-  ...spread(CAMPAIGN.genericDubai, "Активна", { impressions: 299.59, clicks: 17.70, cost: 41.60 }, windowNov2),
-  ...spread(CAMPAIGN.locationCore, "Активна", { impressions: 439.13, clicks: 32.74, cost: 149.65 }, windowNov2),
-  ...spread(CAMPAIGN.nearMe, "Активна", { impressions: 1759.69, clicks: 73.43, cost: 146.23 }, windowNov2),
-  ...spread(CAMPAIGN.premium, "Активна", { impressions: 251.42, clicks: 13.44, cost: 75.99 }, windowNov2),
-  ...spread(CAMPAIGN.summerCampAges, "Активна", { impressions: 6.60, clicks: 0, cost: 0 }, windowNov2),
-  ...spread(CAMPAIGN.summerCampIndoor, "Активна", { impressions: 34.22, clicks: 2.63, cost: 7.81 }, windowNov2),
-  // 16–25 Nov
-  ...spread(CAMPAIGN.ageSpecific, "Активна", { impressions: 531.58, clicks: 20.57, cost: 210.02 }, windowNov3),
-  ...spread(CAMPAIGN.brand, "Активна", { impressions: 170.33, clicks: 34.61, cost: 27.50 }, windowNov3),
-  ...spread(CAMPAIGN.eyfs, "Активна", { impressions: 1158.78, clicks: 60.49, cost: 148.24 }, windowNov3),
-  ...spread(CAMPAIGN.genericDubai, "Активна", { impressions: 582.20, clicks: 22.47, cost: 105.61 }, windowNov3),
-  ...spread(CAMPAIGN.locationCore, "Активна", { impressions: 754.27, clicks: 58.32, cost: 248.81 }, windowNov3),
-  ...spread(CAMPAIGN.nearMe, "Активна", { impressions: 2168.62, clicks: 90.51, cost: 198.25 }, windowNov3),
-  ...spread(CAMPAIGN.premium, "Активна", { impressions: 412.08, clicks: 15.08, cost: 77.53 }, windowNov3),
-  ...spread(CAMPAIGN.summerCampAges, "Активна", { impressions: 10.06, clicks: 0, cost: 0 }, windowNov3),
-  ...spread(CAMPAIGN.summerCampIndoor, "Активна", { impressions: 31.11, clicks: 0.62, cost: 0.83 }, windowNov3),
+  // 3–29 Nov: exact daily figures from Google Ads (via Windsor.ai)
+  ...dailyRows(),
 
   // Paused all along — always shown (date: null rows aren't range-filtered), zero spend
   { date: null, campaign: "PPD | Search | Montessori Reggio", status: "Пауза", impressions: 0, clicks: 0, cost: 0, conversions: 0 },
@@ -529,9 +515,10 @@ export const periodComparison = [
   { label: "12–18 окт", cost: 2735, clicks: 357, leads: 5, cpl: 547 },
   { label: "19–25 окт", cost: 2389, clicks: 343, leads: 8, cpl: 299 },
   { label: "26 окт–2 ноя", cost: 2124, clicks: 384, leads: 6, cpl: 354 },
-  { label: "3–8 ноя", cost: 956, clicks: 190, leads: 3, cpl: 319 },
-  { label: "9–15 ноя", cost: 728, clicks: 240, leads: 3, cpl: 243 },
-  { label: "16–25 ноя", cost: 1017, clicks: 303, leads: 4, cpl: 254 },
+  { label: "3–8 ноя", cost: 823, clicks: 194, leads: 3, cpl: 274 },
+  { label: "9–15 ноя", cost: 824, clicks: 255, leads: 3, cpl: 275 },
+  { label: "16–22 ноя", cost: 756, clicks: 219, leads: 3, cpl: 252 },
+  { label: "23–29 ноя", cost: 635, clicks: 210, leads: null, cpl: null },
 ];
 
 // Отдельный источник данных: выгрузка Zoho CRM "Предварительные контакты"
