@@ -8,9 +8,9 @@
 |---|---|---|---|
 | KHDA and Nurseries in Dubai | /blog/khda-nursery-licence-ratings | — | опубликована, в sitemap |
 | Winter Camp in Dubai for Toddlers | /blog/winter-camp-toddlers-dubai | — | опубликована, в sitemap |
-| How to Choose a British Nursery in Dubai | /blog/choose-british-nursery-dubai | — | не опубликована (404), карточка в блоге уже ссылка с 24.11 |
-| EYFS vs Montessori | /blog/eyfs-british-nursery-vs-montessori | — | не опубликована (404), карточка в блоге уже ссылка с 27.11 |
-| Choosing a Nursery in Arjan and Al Barsha South | /blog/nursery-arjan-al-barsha-south | https://tilda.ru/page/?pageid=429764109&projectid=11225493 | опубликована 01.12, в sitemap; карточки в блоге нет, Description склеен с текстом KHDA (проверка 02.12) |
+| How to Choose a British Nursery in Dubai | /blog/choose-british-nursery-dubai | — | не опубликована; карточка «Coming soon» (`data-soon`), при публикации убрать атрибут |
+| EYFS vs Montessori | /blog/eyfs-british-nursery-vs-montessori | — | не опубликована; карточка «Coming soon» (`data-soon`), при публикации убрать атрибут |
+| Choosing a Nursery in Arjan and Al Barsha South | /blog/nursery-arjan-al-barsha-south | https://tilda.ru/page/?pageid=429764109&projectid=11225493 | опубликована 01.12, в sitemap, карточка в блоге, ссылка из статьи о KHDA (проверка 02.12) |
 
 ## paddingtonelc.com (JLT)
 
