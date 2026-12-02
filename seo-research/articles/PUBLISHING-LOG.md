@@ -10,7 +10,7 @@
 | Winter Camp in Dubai for Toddlers | /blog/winter-camp-toddlers-dubai | — | опубликована, в sitemap |
 | How to Choose a British Nursery in Dubai | /blog/choose-british-nursery-dubai | — | не опубликована (404), карточка в блоге уже ссылка с 24.11 |
 | EYFS vs Montessori | /blog/eyfs-british-nursery-vs-montessori | — | не опубликована (404), карточка в блоге уже ссылка с 27.11 |
-| Choosing a Nursery in Arjan and Al Barsha South | /blog/nursery-arjan-al-barsha-south | https://tilda.ru/page/?pageid=429764109&projectid=11225493 | сверстана, не опубликована (404 на 30.11); карточки в блоге нет |
+| Choosing a Nursery in Arjan and Al Barsha South | /blog/nursery-arjan-al-barsha-south | https://tilda.ru/page/?pageid=429764109&projectid=11225493 | опубликована 01.12, в sitemap; карточки в блоге нет, Description склеен с текстом KHDA (проверка 02.12) |
 
 ## paddingtonelc.com (JLT)
 
@@ -18,7 +18,7 @@
 |---|---|---|---|
 | Baby Nursery in Dubai | /blog/baby-nursery-dubai | — | опубликована, в sitemap |
 | EYFS Curriculum Explained | /blog/eyfs-curriculum-dubai | — | опубликована, в sitemap |
-| Is My Child Ready for School? | /blog/is-my-child-ready-for-school | https://tilda.ru/page/?pageid=429788109&projectid=7535494 | сверстана, не опубликована (404 на 30.11); в блоге карточка «Coming soon» без ссылки |
+| Is My Child Ready for School? | /blog/is-my-child-ready-for-school | https://tilda.ru/page/?pageid=429788109&projectid=7535494 | опубликована, в sitemap, карточка в блоге ведёт на неё (проверка 02.12) |
 
 Тексты: `seo-research/articles/2026-12_two-articles_arjan-local_jlt-school-ready.md`.
 
