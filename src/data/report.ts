@@ -46,7 +46,8 @@ import { GOOGLE_ADS_DAILY, PAUSED_ON_2026_11_25 } from "./googleAdsDaily";
  * (src/data/googleAdsDaily.ts), not screenshot windows; they replaced the
  * earlier screenshot-derived 3–8, 9–15 and 16–25 Nov estimates on 30 Nov.
  * Generic Dubai, Age Specific and both Summer Camp campaigns were paused on
- * 25 Nov; PPD | Search | Winter Camp started that day.
+ * 25 Nov; PPD | Search | Winter Camp started that day. Daily rows run
+ * through 6 Dec (added 7 Dec).
  *
  * Lead rows: exact per-row dates from CRM exports for 20 Aug onward,
  * filtered to Google Ads (utm_source=google&utm_medium=cpc, attributed
@@ -66,7 +67,7 @@ import { GOOGLE_ADS_DAILY, PAUSED_ON_2026_11_25 } from "./googleAdsDaily";
 
 export const REPORT_CURRENCY = "AED";
 export const DATA_MIN_DATE = "2026-08-01";
-export const DATA_MAX_DATE = "2026-11-29";
+export const DATA_MAX_DATE = "2026-12-06";
 
 function datesBetween(start: string, end: string): string[] {
   const dates: string[] = [];
@@ -478,6 +479,11 @@ const datedLeads: [string, string, string][] = [
   ["2026-11-19", CAMPAIGN.unknown, "VIRTUAL TOUR"],
   ["2026-11-20", CAMPAIGN.unknown, "VIRTUAL TOUR"],
   ["2026-11-23", CAMPAIGN.brand, "VIRTUAL TOUR"],
+  // Tilda export of 7 Dec (2–6 Dec)
+  ["2026-12-02", CAMPAIGN.gbp, "VIRTUAL TOUR"],
+  ["2026-12-03", CAMPAIGN.unknown, "VIRTUAL TOUR"],
+  ["2026-12-04", CAMPAIGN.brand, "VIRTUAL TOUR"],
+  ["2026-12-06", CAMPAIGN.unknown, "VIRTUAL TOUR"],
 ];
 
 export const leadRows: LeadRow[] = [
@@ -519,6 +525,7 @@ export const periodComparison = [
   { label: "9–15 ноя", cost: 824, clicks: 255, leads: 3, cpl: 275 },
   { label: "16–22 ноя", cost: 756, clicks: 219, leads: 3, cpl: 252 },
   { label: "23–29 ноя", cost: 635, clicks: 210, leads: null, cpl: null },
+  { label: "30 ноя–6 дек", cost: 430, clicks: 145, leads: 4, cpl: 108 },
 ];
 
 // Отдельный источник данных: выгрузка Zoho CRM "Предварительные контакты"
