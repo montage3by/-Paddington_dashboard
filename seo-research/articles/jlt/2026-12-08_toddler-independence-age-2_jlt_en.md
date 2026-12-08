@@ -27,7 +27,7 @@
 | Canonical | `https://paddingtonelc.com/blog/toddler-independence-age-2` |
 | og:title | `"Let Me Try!": What Independence Looks Like at Age 2` |
 | og:description | `Choosing, trying, helping: three signs of growing independence at two, and how to support your toddler through the frustrating moments.` |
-| og:image | кадр из рилса «Let me try!» или фото малыша за делом, 1200×630, файл `toddler-independence-age-2-paddington-jlt.jpg` |
+| og:image | 1200×630, см. «Креативы», файл `toddler-independence-age-2-paddington-jlt.jpg` |
 | og:type | `article` |
 | Индексация | разрешена |
 
@@ -53,15 +53,25 @@
 
 ### Уточнить у клиента
 
-1. Рилс снят в JLT? Аккаунт общий (`paddingtonecc`), в хештегах есть #PaddingtonJLT. Если снято в Arjan, раздел «How we support independence at Paddington» оставить, но без слов «in our JLT rooms».
-2. Можно ли встроить рилс в статью и использовать кадры из него как фото.
+1. Рилс снят в JLT? Аккаунт общий (`paddingtonecc`), в хештегах есть #PaddingtonJLT. Раздел «How we support independence at Paddington» говорит о Paddington в целом, поэтому подходит в любом случае.
+2. Есть ли фото из групп JLT по списку ниже и согласие родителей на их публикацию.
 
-### Фото (alt)
+### Креативы
 
-1. Первый экран, кадр «Let me try!» из рилса: `Toddler trying to do something by herself at Paddington Nursery, JLT`
-2. Ребёнок выбирает игрушку с полки: `Two-year-old choosing a toy from an open shelf at a British nursery in JLT`
-3. Ребёнок помогает убрать или накрыть на стол: `Toddler helping to tidy up toys at Paddington Nursery JLT`
-Имена файлов: `toddler-let-me-try-paddington-jlt.jpg`, `toddler-choosing-toys-nursery-jlt.jpg`, `toddler-helping-tidy-up-jlt.jpg`.
+Рилс в статью не встраиваем. Нужны 3 фото в текст и обложка для соцсетей. Лучший вариант — настоящие фото из групп JLT: им доверяют больше, чем стоку. Формат фото в тексте — горизонтальный 1200×750, как в других статьях блога (`pd-fig`).
+
+| № | Где | Что в кадре | alt | Файл |
+|---|---|---|---|---|
+| 1 | После раздела «What independence looks like at age two» | Малыш сам надевает обувь или носок, воспитатель присел рядом и смотрит, но не помогает руками | `Two-year-old putting on his own shoes with a teacher nearby at Paddington Nursery, JLT` | `toddler-let-me-try-paddington-jlt.jpg` |
+| 2 | Раздел «Choosing what to play with» | Ребёнок тянется к низкой открытой полке с корзинками игрушек, выбирает сам | `Two-year-old choosing a toy from an open shelf at a British nursery in JLT` | `toddler-choosing-toys-nursery-jlt.jpg` |
+| 3 | После раздела «Helping with everyday tasks» | Малыш убирает игрушки в корзину или несёт стакан к столу на перекусе | `Toddler helping to tidy up toys at Paddington Nursery JLT` | `toddler-helping-tidy-up-jlt.jpg` |
+| og | Вкладка «Социальные сети», 1200×630 | Кадр 1, обрезанный по горизонтали. Без фото — карточка с фразой «Let me try!» на фирменном фоне JLT и логотипом | — | `toddler-independence-age-2-paddington-jlt.jpg` |
+
+Подписи под фото (`figcaption`) — в тексте статьи. Для фото 2 подпись: «Low, open shelves make choosing easy».
+
+Чего избегать: плачущих детей (раздел о фрустрации подан спокойно, без драмы); постановочного стока с явно нерелевантным интерьером; фотореалистичных ИИ-картинок «детей в Paddington» — читатель примет их за настоящие фото сада.
+
+Если своих фото нет — иллюстрации в стиле анимированного рилса от 24.11 (плоская графика, мягкие цвета, без лиц крупным планом). Они честно выглядят как рисунок и не требуют согласия родителей.
 
 ### Карточка на /blog
 
@@ -110,6 +120,8 @@ In the EYFS, the British framework for children from birth to five, these moment
 [id="choosing"]
 
 At two, children begin to know what they like. They walk to the shelf, pick the blocks over the puzzle and carry them to their favourite spot. That small choice matters: it tells your child that their ideas count.
+
+[`pd-fig`: фото 2 + подпись «Low, open shelves make choosing easy»]
 
 You can make choosing easier by keeping a few toys on low, open shelves and rotating them every week or two. Too many options at once can overwhelm a toddler, so two or three choices work better than a full toy box.
 
@@ -194,7 +206,6 @@ We're at Armada Towers, Cluster P, JLT, open daily from 8 AM to 6 PM. Book a tou
 [`pd-src`]
 
 - EYFS statutory framework (prime areas, characteristics of effective teaching and learning, progress check at age two): https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2
-- Paddington post, 24 November 2026: https://www.instagram.com/paddingtonecc/reel/DgIHw1jtyyo/
 - Paddington Nursery JLT (ages, approach, hours, address): https://paddingtonelc.com/
 
 ---
