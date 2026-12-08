@@ -29,17 +29,24 @@
 | Язык страницы | `en` |
 | og:title | `Meet Miss Sophie: Life in Our Toddler Room for 2–3 Year Olds` |
 | og:description | `How toddlers grow, settle in and find their confidence. Miss Sophie from the 2–3 room at Paddington Park, Arjan, shares her approach.` |
-| og:image | кадр из рилса: Miss Sophie читает книгу с малышами, 1200×630. Имя файла: `miss-sophie-toddler-room-paddington-park.jpg` |
+| og:image | карточка 1200×630 в цветах блога (#f4f1e3, #1c4130, #c4a362; Cormorant Garamond и Montserrat): «Meet Miss Sophie», подзаголовок, Paddington Park · Arjan и фото Miss Sophie с малышом. Файл `miss-sophie-toddler-room-paddington-park-og.jpg` |
 | og:type | `article` |
 
 **Ключевые запросы.** Высокочастотные запросы из исследования вписаны естественно, по 1–2 раза: british nursery · nursery in Dubai · EYFS · nursery near me (не дословно, через «close to home»). Средне- и низкочастотные: nursery for 2 year olds · toddler room · settling in nursery · child-led learning · nursery in Arjan · british nursery Al Barsha South.
 Главный ВЧ-кластер «nursery dubai / british nursery / nursery near me» закреплён за главной страницей. В статье он поддерживает главную, а не конкурирует с ней.
 
-**Имена файлов фото** (латиница, через дефис, до загрузки в Tilda):
-- `miss-sophie-teacher-2-3-room-paddington-park.jpg`
-- `miss-sophie-reading-with-toddlers.jpg`
-- `toddlers-play-paddington-park-arjan.jpg`
-- `family-settling-in-paddington-park-nursery.jpg`
+**Фото** (присланы 08.12, обрезаны под блог; в паре оба фото одного формата 3:4):
+
+| Файл | Размер | Где |
+|---|---|---|
+| `miss-sophie-teacher-2-3-room-paddington-park.jpg` | 800×1200 | Первый экран |
+| `miss-sophie-toddler-walking-paddington-park.jpg` | 900×1200 | Пара 1, слева («What changes between two and three») |
+| `toddler-picture-book-paddington-park.jpg` | 900×1200 | Пара 1, справа |
+| `miss-sophie-reading-with-toddlers.jpg` | 900×1200 | Пара 2, слева («Settling in») |
+| `family-settling-in-paddington-park-nursery.jpg` | 900×1200 | Пара 2, справа |
+| `miss-sophie-toddler-room-paddington-park-og.jpg` | 1200×630 | Вкладка «Социальные сети» |
+
+В коде пары ставить `width="900" height="1200"`, у первого экрана — `width="800" height="1200"`.
 
 ---
 
@@ -62,7 +69,7 @@ Between two and three, children change quickly. One week they need help with the
 
 **Строка `ppb-meta`:** `<time datetime="ГГГГ-ММ-ДД">[дата публикации]</time>` · 4 min read · Paddington Park, Arjan
 
-**Фото `ppb-hero__photo`:** Miss Sophie в классе (кадр из рилса, вертикальный).
+**Фото `ppb-hero__photo`:** `miss-sophie-teacher-2-3-room-paddington-park.jpg`, портрет Miss Sophie.
 alt: `Miss Sophie, teacher in the 2–3 room at Paddington Park, Arjan`
 
 ### 3.3. Оглавление `ppb-toc` — «In this guide»
@@ -104,9 +111,9 @@ At this age, every day brings something new: a little more independence, new fri
 - **Moving and making.** Climbing, running and drawing build big muscles and the fine motor skills needed later to hold a pencil.
 
 [Фото-пара `ppb-fig ppb-fig_pair`]
-- Фото 1: Miss Sophie читает книгу с малышами. alt: `Miss Sophie reading a picture book with toddlers at Paddington Park`
-- Фото 2: малыши играют в классе. alt: `Toddlers playing together in the 2–3 room at Paddington Park nursery in Arjan`
-- Подпись `figcaption`: Stories, songs and play fill the day in our 2–3 room.
+- Слева: `miss-sophie-toddler-walking-paddington-park.jpg`. alt: `Miss Sophie encouraging a toddler to walk across the classroom at Paddington Park`
+- Справа: `toddler-picture-book-paddington-park.jpg`. alt: `Toddler exploring a picture book about animals at Paddington Park nursery`
+- Подпись `figcaption`: Moving, talking, exploring: every day brings something new at two.
 
 ## Following each child's lead
 [id="child-led"]
@@ -131,9 +138,10 @@ Children often surprise themselves with what they can do. For that to happen, th
 
 Starting nursery is a big step for a two-year-old. Miss Sophie believes that a good relationship between nursery and family helps children "feel secure and settled". Families in her room bring in family photographs, which give children "a lovely connection to home" and support them emotionally through this new and exciting change.
 
-[Фото `ppb-fig`, одиночное]
-- Фото: семья с ребёнком у таблички «Welcome to Paddington Park». alt: `A family settling their toddler in at Paddington Park nursery in Arjan`
-- Подпись: Family photos give toddlers a familiar face to look for during the day.
+[Фото-пара `ppb-fig ppb-fig_pair`]
+- Слева: `miss-sophie-reading-with-toddlers.jpg`. alt: `Miss Sophie reading a picture book with a smiling toddler at Paddington Park`
+- Справа: `family-settling-in-paddington-park-nursery.jpg`. alt: `A family with their son at the Welcome to Paddington Park sign in Arjan`
+- Подпись `figcaption`: A warm welcome: stories with Miss Sophie and family time at the door.
 
 ## Choosing a nursery for your two-year-old
 [id="choosing"]
