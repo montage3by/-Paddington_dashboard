@@ -11,6 +11,7 @@
 | How to Choose a British Nursery in Dubai | /blog/choose-british-nursery-dubai | — | не опубликована; карточка «Coming soon» (`data-soon`), при публикации убрать атрибут |
 | EYFS vs Montessori | /blog/eyfs-british-nursery-vs-montessori | — | не опубликована; карточка «Coming soon» (`data-soon`), при публикации убрать атрибут |
 | Choosing a Nursery in Arjan and Al Barsha South | /blog/nursery-arjan-al-barsha-south | https://tilda.ru/page/?pageid=429764109&projectid=11225493 | опубликована 01.12, в sitemap, карточка в блоге, ссылка из статьи о KHDA (проверка 02.12) |
+| Meet Ms Sophie: Life in Our Toddler Room for 2–3 Year Olds | /blog/toddler-room-2-3-years | — | написана 08.12, не опубликована. Перед публикацией уточнить у клиента: Ms или Miss Sophie, слова из рилса, согласие на фото. Текст: `2026-12-08_toddler-room-ms-sophie_en.md` |
 
 ## paddingtonelc.com (JLT)
 
