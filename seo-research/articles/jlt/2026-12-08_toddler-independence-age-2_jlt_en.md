@@ -60,14 +60,18 @@
 
 Рилс в статью не встраиваем. Нужны 3 фото в текст и обложка для соцсетей. Лучший вариант — настоящие фото из групп JLT: им доверяют больше, чем стоку. Формат фото в тексте — горизонтальный 1200×750, как в других статьях блога (`pd-fig`).
 
-| № | Где | Что в кадре | alt | Файл |
+| № | Где | Фото (прислано 08.12) | alt | Файл (1200×750) |
 |---|---|---|---|---|
-| 1 | После раздела «What independence looks like at age two» | Малыш сам надевает обувь или носок, воспитатель присел рядом и смотрит, но не помогает руками | `Two-year-old putting on his own shoes with a teacher nearby at Paddington Nursery, JLT` | `toddler-let-me-try-paddington-jlt.jpg` |
-| 2 | Раздел «Choosing what to play with» | Ребёнок тянется к низкой открытой полке с корзинками игрушек, выбирает сам | `Two-year-old choosing a toy from an open shelf at a British nursery in JLT` | `toddler-choosing-toys-nursery-jlt.jpg` |
-| 3 | После раздела «Helping with everyday tasks» | Малыш убирает игрушки в корзину или несёт стакан к столу на перекусе | `Toddler helping to tidy up toys at Paddington Nursery JLT` | `toddler-helping-tidy-up-jlt.jpg` |
-| og | Вкладка «Социальные сети», 1200×630 | Кадр 1, обрезанный по горизонтали. Без фото — карточка с фразой «Let me try!» на фирменном фоне JLT и логотипом | — | `toddler-independence-age-2-paddington-jlt.jpg` |
+| 1 | После раздела «What independence looks like at age two» | Девочка сама играет у подноса с водой, ложками и мисками | `Toddler playing on her own at a water tray in a British nursery in JLT` | `toddler-let-me-try-paddington-jlt.jpg` |
+| 2 | Раздел «Choosing what to play with» | Малыш тянется к полке с игрушками, воспитатель придерживает | `Toddler choosing a toy from a low shelf with a teacher beside him` | `toddler-choosing-toys-nursery-jlt.jpg` |
+| 3 | Раздел «Trying things for themselves», после «Tip» | Мальчик сам открывает клей-карандаш, воспитатель рядом | `Child trying to open a glue stick by himself while a teacher stands nearby` | `child-trying-by-himself-nursery-jlt.jpg` |
+| og | Вкладка «Социальные сети», 1200×630 | Кадр фото 1 | — | `toddler-independence-age-2-paddington-jlt.jpg` |
 
-Подписи под фото (`figcaption`) — в тексте статьи. Для фото 2 подпись: «Low, open shelves make choosing easy».
+Фото девочки с ножницами не используем: ребёнку на вид 5–6 лет, а статья про двухлеток. Раздел «Helping with everyday tasks» остаётся без фото, пока нет кадра, где малыш убирает игрушки или накрывает на стол.
+
+Если фото сняты в Paddington JLT, в alt можно добавить «at Paddington Nursery JLT». Если это сток, не связывать их с садом ни в alt, ни в подписях.
+
+Подписи под фото (`figcaption`) — в тексте статьи.
 
 Чего избегать: плачущих детей (раздел о фрустрации подан спокойно, без драмы); постановочного стока с явно нерелевантным интерьером; фотореалистичных ИИ-картинок «детей в Paddington» — читатель примет их за настоящие фото сада.
 
@@ -135,14 +139,14 @@ That's fine. Each attempt builds coordination, problem-solving and confidence. T
 [`pd-note`]
 **Tip:** build extra time into the parts of the day when your child wants to do it alone. Five more minutes in the morning can save a battle at the front door.
 
+[`pd-fig`: фото 3 + подпись «Trying it alone, with a teacher close by»]
+
 ## Helping with everyday tasks
 [id="helping"]
 
 Two-year-olds love to be useful. They can put toys back in a box, carry a cup to the table, wipe a spill or put their shoes by the door. These jobs may seem small, but they teach routine, responsibility and the feeling of belonging.
 
 Invite your child to help rather than asking them to "do a chore". "Can you help me find the spoons?" sounds like a game, not a task.
-
-[`pd-fig`: фото 3 + подпись «Small jobs, like tidying up, help toddlers feel capable»]
 
 ## When it doesn't work: frustration
 [id="frustration"]
