@@ -53,7 +53,7 @@ Between two and three, children change quickly. One week they need help with the
 
 "I'm a bubbly, outgoing person who loves to bring fun and positive energy," says Miss Sophie. "I love to laugh, sing and dance with the children, creating a happy and engaging environment where they can feel comfortable being themselves."
 
-For her, everything starts with how a child feels: "I believe every child should feel safe, comfortable, cared for and valued when they come into the nursery." A warm room helps children feel confident, build friendships and enjoy learning. [Watch Miss Sophie's introduction on Instagram.]
+For her, everything starts with how a child feels when they come into the nursery: "I believe every child should feel safe, comfortable, cared for and valued." A warm room helps children feel confident, build friendships and enjoy learning. [Watch Miss Sophie's introduction on Instagram.]
 
 ## What changes between two and three
 
@@ -85,7 +85,7 @@ Starting nursery is a big step for a two-year-old. Miss Sophie believes that a g
 
 ## Choosing a nursery for your two-year-old
 
-If you're comparing nurseries for a toddler, ask about the room your child will join:
+If you're comparing nurseries in Dubai for a toddler, ask about the room your child will join:
 
 - Who are the teachers, and how long have they worked with this age group?
 - How do they support eating, dressing and toilet training?
