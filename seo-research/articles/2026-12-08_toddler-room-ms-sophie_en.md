@@ -11,7 +11,7 @@
 - **Метка над H1:** Parent guide. **Строка под вступлением:** `[дата публикации] · 4 min read · Paddington Park, Arjan`.
 - **Page title (58):** Meet Miss Sophie: Our Toddler Room for 2–3 Year Olds
 - **Page description (150):** What changes between two and three, how toddlers settle in and when to step back. Miss Sophie from our Arjan toddler room shares her approach.
-- **Ключевые запросы (вшиты):** nursery for 2 year olds · toddler room · settling in nursery · toddler independence · child-led learning · eyfs · nursery in arjan · british nursery al barsha south
+- **Ключевые запросы (вшиты):** nursery for 2 year olds · toddler room · settling in nursery · child-led learning · eyfs · nursery in arjan · british nursery al barsha south
 - **Разметка:** Article + FAQPage (3 вопроса) + BreadcrumbList (Home → Parent guides → статья). JSON-LD — в конце файла.
 - **Ссылки:**
   - «Paddington Park» в последнем блоке → https://paddingtonparkdubai.com/

@@ -32,7 +32,7 @@
 | og:image | кадр из рилса: Miss Sophie читает книгу с малышами, 1200×630. Имя файла: `miss-sophie-toddler-room-paddington-park.jpg` |
 | og:type | `article` |
 
-**Ключевые запросы.** Высокочастотные запросы из исследования вписаны естественно, по 1–2 раза: british nursery · nursery in Dubai · EYFS · nursery near me (не дословно, через «close to home»). Средне- и низкочастотные: nursery for 2 year olds · toddler room · settling in nursery · toddler independence · child-led learning · nursery in Arjan · british nursery Al Barsha South.
+**Ключевые запросы.** Высокочастотные запросы из исследования вписаны естественно, по 1–2 раза: british nursery · nursery in Dubai · EYFS · nursery near me (не дословно, через «close to home»). Средне- и низкочастотные: nursery for 2 year olds · toddler room · settling in nursery · child-led learning · nursery in Arjan · british nursery Al Barsha South.
 Главный ВЧ-кластер «nursery dubai / british nursery / nursery near me» закреплён за главной страницей. В статье он поддерживает главную, а не конкурирует с ней.
 
 **Имена файлов фото** (латиница, через дефис, до загрузки в Tilda):

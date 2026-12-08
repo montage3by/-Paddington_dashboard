@@ -20,6 +20,7 @@
 | Baby Nursery in Dubai | /blog/baby-nursery-dubai | — | опубликована, в sitemap |
 | EYFS Curriculum Explained | /blog/eyfs-curriculum-dubai | — | опубликована, в sitemap |
 | Is My Child Ready for School? | /blog/is-my-child-ready-for-school | https://tilda.ru/page/?pageid=429788109&projectid=7535494 | опубликована, в sitemap, карточка в блоге ведёт на неё (проверка 02.12) |
+| "Let Me Try!": What Independence Looks Like at Age 2 | /blog/toddler-independence-age-2 | — | написана 08.12 по рилсу от 24.11, не опубликована. Уточнить: снят ли рилс в JLT, можно ли брать кадры. Текст и вёрстка: `jlt/2026-12-08_toddler-independence-age-2_jlt_en.md` |
 
 Тексты: `seo-research/articles/2026-12_two-articles_arjan-local_jlt-school-ready.md`.
 
