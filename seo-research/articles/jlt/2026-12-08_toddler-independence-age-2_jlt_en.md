@@ -65,7 +65,7 @@
 | 1 | После раздела «What independence looks like at age two» | Девочка сама играет у подноса с водой, ложками и мисками | `Toddler playing on her own at a water tray in a British nursery in JLT` | `toddler-let-me-try-paddington-jlt.jpg` |
 | 2 | Раздел «Choosing what to play with» | Малыш тянется к полке с игрушками, воспитатель придерживает | `Toddler choosing a toy from a low shelf with a teacher beside him` | `toddler-choosing-toys-nursery-jlt.jpg` |
 | 3 | Раздел «Trying things for themselves», после «Tip» | Малыш сам поднимает поднос с игрушечными животными, воспитатель рядом улыбается и не вмешивается (замена 08.12, фото из группы Paddington: на стене Paddington Bear, таблички классов) | `Toddler lifting a play tray by himself while his teacher watches at Paddington Nursery` | `toddler-trying-by-himself-paddington-jlt.jpg` |
-| og | Вкладка «Социальные сети», 1200×630 | Кадр фото 1 | — | `toddler-independence-age-2-paddington-jlt.jpg` |
+| og | Вкладка «Социальные сети», 1200×630 | Карточка «Let me try!» в цветах блога JLT с фото малыша с подносом | — | `toddler-independence-age-2-paddington-jlt.jpg` |
 
 Фото мальчика с клей-карандашом заменено: ребёнок старше двух лет. Фото девочки с ножницами не используем: ребёнку на вид 5–6 лет, а статья про двухлеток. Раздел «Helping with everyday tasks» остаётся без фото, пока нет кадра, где малыш убирает игрушки или накрывает на стол.
 

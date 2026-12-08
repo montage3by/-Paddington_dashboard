@@ -43,7 +43,7 @@
 | 1 | `toddler-let-me-try-paddington-jlt.jpg` | 1200×750 | После раздела «What independence looks like at age two» | `Toddler playing on her own at a water tray in a British nursery in JLT` | Every "let me try" is a small step towards confidence |
 | 2 | `toddler-choosing-toys-nursery-jlt.jpg` | 1200×750 | Раздел «Choosing what to play with», после первого абзаца | `Toddler choosing a toy from a low shelf with a teacher beside him` | Low, open shelves make choosing easy |
 | 3 | `toddler-trying-by-himself-paddington-jlt.jpg` | 1200×750 | Раздел «Trying things for themselves», после «Tip» | `Toddler lifting a play tray by himself while his teacher watches at Paddington Nursery` | Trying it alone, with a teacher close by |
-| og | `toddler-independence-age-2-paddington-jlt.jpg` | 1200×630 | Вкладка «Социальные сети» | — | — |
+| og | `toddler-independence-age-2-paddington-jlt.jpg` | 1200×630 | Вкладка «Социальные сети» | — | Карточка в цветах блога JLT (#fffbf1, #c25e2f, #c4a362, Montserrat): «Let me try!», подзаголовок, Paddington Nursery · JLT и фото малыша с подносом. Не повторяет фото 1 |
 
 Код фото, как в других статьях блога:
 ```html
