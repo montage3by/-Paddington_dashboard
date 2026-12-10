@@ -1,5 +1,12 @@
 # Google Ads — журнал изменений (Paddington Park, 252-483-0937)
 
+## 10 декабря 2026
+
+- **Winter Camp (24543543351):** у обоих объявлений не было UTM-меток. Добавил суффикс конечного URL на уровне кампании: `utm_source=google&utm_medium=cpc&utm_campaign=ppd-search-winter-camp&utm_adgroup=winter-camp&utm_content=rsa`. Откат: `set_url_options` с пустым `final_url_suffix`.
+- **Проверка меток.** У остальных кампаний (Brand, Near Me, Location Core, EYFS, Premium) UTM-метки в конечных URL стоят правильно.
+- **Лид 8 декабря** пришёл с `utm_source=gbp`, но с `gad_campaignid=23884557792` (Near Me) и `wbraid`. Объявления Near Me ведут на URL с метками google/cpc. Вероятное объяснение (не подтверждено): клик по рекламе в Google Картах через адрес из профиля компании, при котором открывается сайт из профиля с метками gbp. Такие лиды в дашборде относим к Near Me.
+- **Бюджет Winter Camp** с 7 декабря около 21 AED в день, то есть снижение до 20 AED применено.
+
 ## 2 декабря 2026
 
 **Минус-слова (кампания целиком):**

@@ -485,7 +485,9 @@ const datedLeads: [string, string, string][] = [
   ["2026-12-04", CAMPAIGN.brand, "VIRTUAL TOUR"],
   ["2026-12-06", CAMPAIGN.unknown, "VIRTUAL TOUR"],
   // Tilda export of 10 Dec (7–9 Dec). The 8 Dec Near Me lead landed with
-  // utm_source=gbp but gad_campaignid=23884557792 (Near Me) — an ad click.
+  // utm_source=gbp but gad_campaignid=23884557792 (Near Me) — a paid click,
+  // likely a Maps ad opening the Business Profile website URL. Rule: a gbp
+  // lead with gad_campaignid is attributed to that campaign.
   ["2026-12-08", CAMPAIGN.locationCore, "VIRTUAL TOUR"],
   ["2026-12-08", CAMPAIGN.nearMe, "VIRTUAL TOUR"],
 ];
