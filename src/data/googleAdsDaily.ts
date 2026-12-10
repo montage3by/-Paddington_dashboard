@@ -1,7 +1,7 @@
 /**
  * Exact daily Google Ads figures for Paddington Park (account 252-483-0937),
  * pulled from the Google Ads API through Windsor.ai (3–29 Nov on 30 Nov 2026,
- * 30 Nov–6 Dec on 7 Dec 2026).
+ * 30 Nov–6 Dec on 7 Dec, 7–9 Dec on 10 Dec 2026).
  * Each entry: [campaign key, cost AED, clicks, impressions].
  * Replaces the screenshot-derived 3–8 Nov, 9–15 Nov and 16–25 Nov windows.
  */
@@ -42,6 +42,9 @@ export const GOOGLE_ADS_DAILY: Record<string, DailyEntry[]> = {
   "2026-12-04": [["eyfs", 5.91, 2, 20], ["premium", 5.71, 1, 17], ["brand", 4.74, 11, 33], ["nearMe", 8.03, 3, 60], ["locationCore", 6.71, 2, 23], ["winterCamp", 36.2, 8, 221]],
   "2026-12-05": [["eyfs", 0, 0, 17], ["premium", 0, 0, 10], ["brand", 3.76, 4, 15], ["nearMe", 11.8, 4, 75], ["locationCore", 5.8, 1, 19], ["winterCamp", 30.54, 7, 161]],
   "2026-12-06": [["eyfs", 2.97, 1, 29], ["premium", 0, 0, 13], ["brand", 0.65, 1, 12], ["nearMe", 5.95, 2, 83], ["locationCore", 0, 0, 20], ["winterCamp", 31.51, 8, 229]],
+  "2026-12-07": [["eyfs", 2.9, 1, 46], ["premium", 0, 0, 6], ["brand", 4.07, 6, 25], ["nearMe", 2.86, 1, 161], ["locationCore", 18.79, 3, 44], ["winterCamp", 21.13, 7, 170]],
+  "2026-12-08": [["eyfs", 6, 2, 31], ["premium", 0, 0, 11], ["brand", 6.66, 9, 35], ["nearMe", 19.65, 7, 162], ["locationCore", 23.62, 4, 47], ["winterCamp", 21.42, 7, 159]],
+  "2026-12-09": [["eyfs", 3, 1, 30], ["premium", 5.87, 1, 26], ["brand", 3.72, 5, 20], ["nearMe", 18.32, 7, 142], ["locationCore", 5, 1, 31], ["winterCamp", 20.73, 8, 159]],
 };
 
 /** Campaigns paused on 25 Nov 2026 (their last day with traffic). */
