@@ -47,7 +47,7 @@ import { GOOGLE_ADS_DAILY, PAUSED_ON_2026_11_25 } from "./googleAdsDaily";
  * earlier screenshot-derived 3–8, 9–15 and 16–25 Nov estimates on 30 Nov.
  * Generic Dubai, Age Specific and both Summer Camp campaigns were paused on
  * 25 Nov; PPD | Search | Winter Camp started that day. Daily rows run
- * through 9 Dec (updated 10 Dec).
+ * through 13 Dec (updated 14 Dec).
  *
  * Lead rows: exact per-row dates from CRM exports for 20 Aug onward,
  * filtered to Google Ads (utm_source=google&utm_medium=cpc, attributed
@@ -67,7 +67,7 @@ import { GOOGLE_ADS_DAILY, PAUSED_ON_2026_11_25 } from "./googleAdsDaily";
 
 export const REPORT_CURRENCY = "AED";
 export const DATA_MIN_DATE = "2026-08-01";
-export const DATA_MAX_DATE = "2026-12-09";
+export const DATA_MAX_DATE = "2026-12-13";
 
 function datesBetween(start: string, end: string): string[] {
   const dates: string[] = [];
@@ -488,6 +488,9 @@ const datedLeads: [string, string, string][] = [
   // utm_source=gbp but gad_campaignid=23884557792 (Near Me) — an ad click.
   ["2026-12-08", CAMPAIGN.locationCore, "VIRTUAL TOUR"],
   ["2026-12-08", CAMPAIGN.nearMe, "VIRTUAL TOUR"],
+  // Tilda export of 14 Dec (8–12 Dec): no new admissions leads. The two
+  // rows after 9 Dec are Pop-Up event signups (form "form", /popup) from
+  // Instagram/Facebook — social, excluded.
 ];
 
 export const leadRows: LeadRow[] = [
@@ -530,7 +533,7 @@ export const periodComparison = [
   { label: "16–22 ноя", cost: 756, clicks: 219, leads: 3, cpl: 252 },
   { label: "23–29 ноя", cost: 635, clicks: 210, leads: null, cpl: null },
   { label: "30 ноя–6 дек", cost: 430, clicks: 145, leads: 4, cpl: 108 },
-  { label: "7–9 дек", cost: 184, clicks: 70, leads: 2, cpl: 92 },
+  { label: "7–13 дек", cost: 429, clicks: 170, leads: 2, cpl: 214 },
 ];
 
 // Отдельный источник данных: выгрузка Zoho CRM "Предварительные контакты"
