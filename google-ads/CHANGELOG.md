@@ -1,5 +1,20 @@
 # Google Ads — журнал изменений (Paddington Park, 252-483-0937)
 
+## 15 декабря 2026
+
+По итогам мини-аудита 3–14 декабря.
+
+**Минус-слова (кампания целиком):**
+- EYFS British (23884557594), 7 шт.: [eyfs curriculum] (точное), "what is" (фраза), framework, pdf, training, course, jobs. Причина: 32 из 41 AED ушли на информационные запросы «eyfs curriculum» и «what is eyfs».
+- Near Me (23884557792), 3 шт.: "little champions" (фраза), dewdrops, french.
+- Winter Camp (24543543351), 5 шт. (фраза): loco bear, orange wheels, green planet, dubai chambers, jebel ali south. Это названия чужих кэмпов.
+
+**Ставка:** Location Core → группа Arjan (192186373610), макс. цена клика 7 → 9 AED. Откат: `set_max_cpc` 7000000. Другие группы без изменений.
+
+**Проверить:**
+- 22 декабря: Arjan — цена клика, доля потерянных показов из-за рейтинга (было 63% по всей кампании), заявки.
+- В интерфейсе всё ещё не сделано: whatsapp_click, phone_click, Conversation started → вторичные конверсии.
+
 ## 10 декабря 2026
 
 - **Winter Camp (24543543351):** у обоих объявлений не было UTM-меток. Добавил суффикс конечного URL на уровне кампании: `utm_source=google&utm_medium=cpc&utm_campaign=ppd-search-winter-camp&utm_adgroup=winter-camp&utm_content=rsa`. Откат: `set_url_options` с пустым `final_url_suffix`.
