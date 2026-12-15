@@ -61,17 +61,23 @@
 
 ### Фото
 
-Присланы 15.12 (вертикальные кадры 9:16), обрезаны до 4:3, 1200×900: в формат 16:10 из вертикали не помещаются одновременно лицо ребёнка и то, чем он занят. В коде фото ставить `width="1200" height="900"`.
+Присланы 15.12. Горизонтальные — 1200×900 (4:3), в коде `width="1200" height="900"`. Вертикальные — пара 900×1200 (3:4) в разделе «How we make time for play».
 
-| № | Файл | Где | alt | Подпись |
-|---|---|---|---|---|
-| 1 | `child-pouring-water-play-nursery-jlt.jpg` | После раздела «What learning through play means» | `Child pouring water between cups during pretend café play at a British nursery in JLT` | Pouring, mixing, pretending: play is how young children make sense of the world |
-| 2 | `early-maths-counting-play-nursery-jlt.jpg` | После списка в «What children learn when they play» | `Child placing counting sticks in a wooden number tray` | Early maths starts with hands-on counting and sorting |
-| 3 | `messy-play-girl-paddington-nursery-jlt.jpg` | Раздел «Messy play», после «Tip» | `Smiling girl with messy hands during a craft activity at Paddington Nursery JLT` | A little mess, a lot of learning |
-| 4 | `boy-building-blocks-train-play-jlt.jpg` | Раздел «How we make time for play» | `Boy building a wooden train track with colourful blocks at Paddington Nursery JLT` | Children lead the play, teachers build on their ideas |
-| og | `learning-through-play-paddington-jlt-og.jpg` | Вкладка «Социальные сети», 1200×630 | — | — |
+| № | Файл | Размер | Где | alt | Подпись |
+|---|---|---|---|---|---|
+| 1 | `child-pouring-water-play-nursery-jlt.jpg` | 1200×900 | После раздела «What learning through play means» | `Child pouring water between cups during pretend café play at a British nursery in JLT` | Pouring, mixing, pretending: play is how young children make sense of the world |
+| 2 | `early-maths-counting-play-nursery-jlt.jpg` | 1200×900 | После списка в «What children learn when they play» | `Child placing counting sticks in a wooden number tray` | Early maths starts with hands-on counting and sorting |
+| 3 | `girl-cutting-paper-scissors-nursery-jlt.jpg` | 1200×900 | Раздел «Messy play», после «Tip» | `Girl cutting paper with child-safe scissors during a craft activity` | Cutting, sticking and creating build the small hand muscles children need to hold a pencil |
+| 4 | `boy-building-blocks-train-play-jlt.jpg` | 900×1200 | Пара в «How we make time for play», слева | `Boy building a wooden train track with colourful blocks at Paddington Nursery JLT` | Подпись одна на пару: Children lead the play, teachers build on their ideas |
+| 5 | `baby-exploring-toys-nursery-jlt.jpg` | 900×1200 | Та же пара, справа | `Baby exploring a toy ring next to a basket of blocks` | |
+| og | `learning-through-play-paddington-jlt-og.jpg` | 1200×630 | Вкладка «Социальные сети» | — | — |
 
-Не использовано: фото малыша с игрушкой-кольцом (статья больше про детей постарше). На фото девочки на руках и бумаге видна масса для поделок, но крупного «беспорядка» в кадре нет: если найдётся кадр с красками, песком или водой, лучше заменить. Фото с девочкой: на футболке крупный логотип Nike, в alt он не упоминается.
+Компонента для пары фото в блоге JLT нет. Код пары (два вертикальных фото рядом, на телефоне друг под другом):
+```html
+<figure class="pd-fig"><div style="display:flex;gap:12px;flex-wrap:wrap"><img src="[ссылка на фото 4]" alt="[alt 4]" loading="lazy" width="900" height="1200" style="flex:1 1 240px;width:calc(50% - 6px);height:auto"><img src="[ссылка на фото 5]" alt="[alt 5]" loading="lazy" width="900" height="1200" style="flex:1 1 240px;width:calc(50% - 6px);height:auto"></div><figcaption>Children lead the play, teachers build on their ideas</figcaption></figure>
+```
+
+Уточнить у клиента: фото девочки с ножницами снято в Paddington? По виду похоже на сток. Если сток, убрать из alt и подписей любые указания на сад (сейчас их нет).
 
 ---
 
@@ -132,7 +138,7 @@ Messy play also works for children who aren't talking much yet. They can explore
 [`pd-note`]
 **Tip:** pack spare clothes and choose things that can get dirty. A messy shirt at pick-up usually means a good day.
 
-[`pd-fig`: фото 3 + подпись «A little mess, a lot of learning»]
+[`pd-fig`: фото 3 + подпись «Cutting, sticking and creating build the small hand muscles children need to hold a pencil»]
 
 ## What research says
 [id="research"]
@@ -153,7 +159,7 @@ Children aged three to five also take part in our "Education Starts Here" activi
 
 And the best part? Children are usually having far too much fun to realise just how much they're learning.
 
-[`pd-fig`: фото 4 + подпись «Children lead the play, teachers build on their ideas»]
+[Пара вертикальных фото 4 + 5, подпись «Children lead the play, teachers build on their ideas»]
 
 ## Play at home: simple ideas
 [id="at-home"]
