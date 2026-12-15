@@ -57,16 +57,21 @@
 
 1. Какие виды messy play реально есть в JLT (песок, вода, краски, тесто?). Если пришлют, заменить общие примеры на «at Paddington».
 2. Рилс снят в JLT? Аккаунт общий, в подписи «Paddington ECC».
-3. Фото для статьи: messy play, игра с песком или водой, ребёнок за делом. Нужно 2–3 горизонтальных фото 1200×750 и согласие родителей.
+3. Согласие родителей на фото детей на сайте.
 
-### Фото (места и alt)
+### Фото
 
-| № | Где | Что в кадре | alt |
-|---|---|---|---|
-| 1 | После раздела «What learning through play means» | Ребёнок увлечённо играет руками: песок, вода, краски | `Child exploring with hands-on play at a British nursery in JLT` |
-| 2 | Раздел «Messy play» | Messy play: краски, тесто, пена | `Toddlers enjoying messy play with paint at Paddington Nursery JLT` |
-| 3 | Раздел «How we make time for play» | Воспитатель играет рядом с детьми | `Teacher joining children's play at Paddington Nursery JLT` |
-| og | Вкладка «Социальные сети», 1200×630 | Карточка в цветах блога JLT с фото 2 | — |
+Присланы 15.12 (вертикальные кадры 9:16), обрезаны до 4:3, 1200×900: в формат 16:10 из вертикали не помещаются одновременно лицо ребёнка и то, чем он занят. В коде фото ставить `width="1200" height="900"`.
+
+| № | Файл | Где | alt | Подпись |
+|---|---|---|---|---|
+| 1 | `child-pouring-water-play-nursery-jlt.jpg` | После раздела «What learning through play means» | `Child pouring water between cups during pretend café play at a British nursery in JLT` | Pouring, mixing, pretending: play is how young children make sense of the world |
+| 2 | `early-maths-counting-play-nursery-jlt.jpg` | После списка в «What children learn when they play» | `Child placing counting sticks in a wooden number tray` | Early maths starts with hands-on counting and sorting |
+| 3 | `messy-play-girl-paddington-nursery-jlt.jpg` | Раздел «Messy play», после «Tip» | `Smiling girl with messy hands during a craft activity at Paddington Nursery JLT` | A little mess, a lot of learning |
+| 4 | `boy-building-blocks-train-play-jlt.jpg` | Раздел «How we make time for play» | `Boy building a wooden train track with colourful blocks at Paddington Nursery JLT` | Children lead the play, teachers build on their ideas |
+| og | `learning-through-play-paddington-jlt-og.jpg` | Вкладка «Социальные сети», 1200×630 | — | — |
+
+Не использовано: фото малыша с игрушкой-кольцом (статья больше про детей постарше). На фото девочки на руках и бумаге видна масса для поделок, но крупного «беспорядка» в кадре нет: если найдётся кадр с красками, песком или водой, лучше заменить. Фото с девочкой: на футболке крупный логотип Nike, в alt он не упоминается.
 
 ---
 
@@ -103,7 +108,7 @@ The EYFS, the British framework for children from birth to five, puts play at th
 
 In a play-based nursery, teachers plan the space, the materials and the questions, and children lead the play.
 
-[`pd-fig`: фото 1 + подпись «Hands-on play is how young children make sense of the world»]
+[`pd-fig`: фото 1 + подпись «Pouring, mixing, pretending: play is how young children make sense of the world»]
 
 ## What children learn when they play
 [id="learn"]
@@ -115,6 +120,8 @@ In a play-based nursery, teachers plan the space, the materials and the question
 - **Physical skills:** big movements like climbing, and small ones like squeezing and pinching.
 - **Confidence:** making choices and seeing what happens.
 
+[`pd-fig`: фото 2 + подпись «Early maths starts with hands-on counting and sorting»]
+
 ## Messy play: why a little mess is worth it
 [id="messy"]
 
@@ -125,7 +132,7 @@ Messy play also works for children who aren't talking much yet. They can explore
 [`pd-note`]
 **Tip:** pack spare clothes and choose things that can get dirty. A messy shirt at pick-up usually means a good day.
 
-[`pd-fig`: фото 2 + подпись «A little mess, a lot of learning»]
+[`pd-fig`: фото 3 + подпись «A little mess, a lot of learning»]
 
 ## What research says
 [id="research"]
@@ -146,7 +153,7 @@ Children aged three to five also take part in our "Education Starts Here" activi
 
 And the best part? Children are usually having far too much fun to realise just how much they're learning.
 
-[`pd-fig`: фото 3 + подпись «Teachers join the play and build on each child's interests»]
+[`pd-fig`: фото 4 + подпись «Children lead the play, teachers build on their ideas»]
 
 ## Play at home: simple ideas
 [id="at-home"]
