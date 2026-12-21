@@ -13,6 +13,7 @@
 | Choosing a Nursery in Arjan and Al Barsha South | /blog/nursery-arjan-al-barsha-south | https://tilda.ru/page/?pageid=429764109&projectid=11225493 | опубликована 01.12, в sitemap, карточка в блоге, ссылка из статьи о KHDA (проверка 02.12) |
 | Meet Miss Sophie: Life in Our Toddler Room for 2–3 Year Olds | /blog/toddler-room-2-3-years | — | написана 08.12, сверена с рилсом, не опубликована. Перед публикацией: показать цитаты Miss Sophie, согласие на фото. Текст: `2026-12-08_toddler-room-ms-sophie_en.md`, вёрстка: `2026-12-08_toddler-room-miss-sophie_for-layout.md` |
 | Why We Choose a Screen-Free Childhood at Paddington Park | /blog/screen-free-childhood | — | написана 15.12 по посту о screen-free, не опубликована. Уточнить: screen-free во всех группах, можно ли ссылаться на ВОЗ, согласие на фото. Текст: `2026-12-15_screen-free-childhood_en.md`, вёрстка: `2026-12-15_screen-free-childhood_for-layout.md` |
+| Holiday Routines for Little Ones | /blog/holiday-routine-toddlers | — | написана 21.12 по посту от 17.12, не опубликована, ждёт фото. Уточнить: даты январского набора, работа сада в каникулы. Текст и вёрстка: `2026-12-21_holiday-routines-toddlers_for-layout.md` |
 
 ## paddingtonelc.com (JLT)
 
