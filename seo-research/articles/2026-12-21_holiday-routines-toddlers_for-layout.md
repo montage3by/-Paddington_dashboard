@@ -69,15 +69,21 @@
 
 1. Январский набор: с какого числа старт и есть ли места в группах. В CTA сейчас общая формулировка «joining us in January».
 2. Сад работает в каникулы (на сайте — «open daily», зимний лагерь)? В статье «возвращение в сад» подано мягко: «whether your child has been away for a week or the whole break».
-3. Фото (пришлют позже) и согласие родителей на детей в кадре.
+3. Согласие родителей на фото детей и взрослых (на фото 4 видны лица родителей).
 
-### Фото (места; файлы пришлют позже)
+### Фото
 
-| № | Где | Что подойдёт | alt (черновик) |
-|---|---|---|---|
-| 1 | Первый экран, вертикальное 800×1200 | Ребёнок за обычным делом дня: обед, сборы на улицу, сказка | `Toddler during an everyday nursery routine at Paddington Park, Arjan` |
-| 2–3 | Пара в «Keeping the holidays calm», 900×1200 | Утренний круг / визуальное расписание; прогулка в парке | уточнить по кадрам |
-| og | 1200×630 | Карточка в цветах блога с фото 1 | — |
+Присланы 21.12 (два скриншота видео и одно фото), будут улучшены нейросетью. После улучшения обрезать: первый экран 800×1200, пары 900×1200, одиночное 900×1200 с `max-width:480px`.
+
+| № | Фото | Где | alt | Подпись |
+|---|---|---|---|---|
+| 1 | Мальчик в короне на горке | Первый экран (`ppb-hero__photo`) | `Boy in a festive costume and crown sliding down a wooden slide at Paddington Park, Arjan` | — |
+| 2 | Мальчик с Сантой | Пара в «Why the holidays feel different», слева | `Boy sitting with Santa during a festive visit at Paddington Park` | Подпись одна на пару: Waiting for something exciting is part of learning about time |
+| 3 | Мальчик в короне (второй кадр) или фото из праздничного дня | Та же пара, справа | уточнить по кадру | |
+| 4 | Родители с малышкой за пластилином | «Starting nursery in the new year», одиночное | `Parents playing with playdough alongside their toddler during a visit to Paddington Park` | A visit is the best way to see a day at Paddington Park |
+| og | Карточка в цветах блога с фото 1 | Вкладка «Социальные сети», 1200×630 | — | — |
+
+Фото с Сантой выбрано осознанно: оно про ожидание праздника и подарков, это тема статьи (подтверждено пользователем 21.12). Если для пары не найдётся второго кадра, фото с Сантой ставить одиночным (`max-width:480px`), а мальчика в короне оставить только на первом экране.
 
 ---
 
@@ -129,6 +135,8 @@ During the festive break, the sequence a child relies on often disappears. There
 
 And then there are the presents. "When can we open them?" is a big question for someone who can't yet count the days.
 
+[ФОТО-ПАРА · фото 2 + фото 3. Подпись: Waiting for something exciting is part of learning about time.]
+
 ## Keeping the holidays calm
 [id="calm"]
 
@@ -140,8 +148,6 @@ You don't need a strict timetable. A little predictability goes a long way.
 - **Make time visible.** A simple picture schedule or a countdown to New Year, and to going back to nursery, helps children see what's coming.
 - **Warn before changes.** "One more game, then we get our shoes on." A small warning makes transitions much easier.
 - **Leave room for quiet.** After a busy day, a calm hour at home with books or simple play helps everyone reset.
-
-[ФОТО-ПАРА · фото 2 + фото 3. Подпись: Small, familiar moments help little ones feel secure.]
 
 ## Back to nursery in January
 [id="january"]
@@ -158,6 +164,8 @@ Whether your child has been away for a week or the whole break, coming back can 
 [id="new-families"]
 
 January is a natural time to start nursery. If you're thinking of joining us, a visit is the best first step: you can see the rooms, meet the team and ask about settling in. Our team helps each child settle gently, at their own pace, so the new routine soon feels like their own.
+
+[ФОТО 4 · одиночное. Подпись: A visit is the best way to see a day at Paddington Park.]
 
 For families nearby, our local guide to choosing a nursery in Arjan and Al Barsha South explains what to compare.
 
