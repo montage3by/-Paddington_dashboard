@@ -12,6 +12,7 @@
 | EYFS vs Montessori | /blog/eyfs-british-nursery-vs-montessori | — | не опубликована; карточка «Coming soon» (`data-soon`), при публикации убрать атрибут |
 | Choosing a Nursery in Arjan and Al Barsha South | /blog/nursery-arjan-al-barsha-south | https://tilda.ru/page/?pageid=429764109&projectid=11225493 | опубликована 01.12, в sitemap, карточка в блоге, ссылка из статьи о KHDA (проверка 02.12) |
 | Meet Miss Sophie: Life in Our Toddler Room for 2–3 Year Olds | /blog/toddler-room-2-3-years | — | написана 08.12, сверена с рилсом, не опубликована. Перед публикацией: показать цитаты Miss Sophie, согласие на фото. Текст: `2026-12-08_toddler-room-ms-sophie_en.md`, вёрстка: `2026-12-08_toddler-room-miss-sophie_for-layout.md` |
+| Why We Choose a Screen-Free Childhood at Paddington Park | /blog/screen-free-childhood | — | написана 15.12 по посту о screen-free, не опубликована. Уточнить: screen-free во всех группах, можно ли ссылаться на ВОЗ, согласие на фото. Текст: `2026-12-15_screen-free-childhood_en.md`, вёрстка: `2026-12-15_screen-free-childhood_for-layout.md` |
 
 ## paddingtonelc.com (JLT)
 
@@ -21,6 +22,7 @@
 | EYFS Curriculum Explained | /blog/eyfs-curriculum-dubai | — | опубликована, в sitemap |
 | Is My Child Ready for School? | /blog/is-my-child-ready-for-school | https://tilda.ru/page/?pageid=429788109&projectid=7535494 | опубликована, в sitemap, карточка в блоге ведёт на неё (проверка 02.12) |
 | "Let Me Try!": What Independence Looks Like at Age 2 | /blog/toddler-independence-age-2 | — | написана 08.12 по рилсу от 24.11, не опубликована. Уточнить: снят ли рилс в JLT, можно ли брать кадры. Текст: `jlt/2026-12-08_toddler-independence-age-2_jlt_en.md`, вёрстка: `jlt/2026-12-08_toddler-independence-age-2_for-layout.md` |
+| Learning Through Play: Why Play-Based Nurseries Matter in the EYFS | /blog/learning-through-play-eyfs | — | написана 15.12 по рилсу о play-based learning, не опубликована. Сверить выводы исследований (источники не открывались), уточнить виды messy play и фото. Текст и вёрстка: `jlt/2026-12-15_learning-through-play-eyfs_jlt_for-layout.md` |
 
 Тексты: `seo-research/articles/2026-12_two-articles_arjan-local_jlt-school-ready.md`.
 
