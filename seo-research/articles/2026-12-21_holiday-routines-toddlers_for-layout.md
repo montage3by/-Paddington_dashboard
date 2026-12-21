@@ -69,21 +69,25 @@
 
 1. Январский набор: с какого числа старт и есть ли места в группах. В CTA сейчас общая формулировка «joining us in January».
 2. Сад работает в каникулы (на сайте — «open daily», зимний лагерь)? В статье «возвращение в сад» подано мягко: «whether your child has been away for a week or the whole break».
-3. Согласие родителей на фото детей и взрослых (на фото 4 видны лица родителей).
+3. Согласие родителей на фото детей и взрослых (на фото 3 видны лица родителей).
 
 ### Фото
 
-Присланы 21.12 (два скриншота видео и одно фото), будут улучшены нейросетью. После улучшения обрезать: первый экран 800×1200, пары 900×1200, одиночное 900×1200 с `max-width:480px`.
+Присланы 21.12 после улучшения, обрезаны под блог Arjan.
 
-| № | Фото | Где | alt | Подпись |
-|---|---|---|---|---|
-| 1 | Мальчик в короне на горке | Первый экран (`ppb-hero__photo`) | `Boy in a festive costume and crown sliding down a wooden slide at Paddington Park, Arjan` | — |
-| 2 | Мальчик с Сантой | Пара в «Why the holidays feel different», слева | `Boy sitting with Santa during a festive visit at Paddington Park` | Подпись одна на пару: Waiting for something exciting is part of learning about time |
-| 3 | Мальчик в короне (второй кадр) или фото из праздничного дня | Та же пара, справа | уточнить по кадру | |
-| 4 | Родители с малышкой за пластилином | «Starting nursery in the new year», одиночное | `Parents playing with playdough alongside their toddler during a visit to Paddington Park` | A visit is the best way to see a day at Paddington Park |
-| og | Карточка в цветах блога с фото 1 | Вкладка «Социальные сети», 1200×630 | — | — |
+| № | Файл | Размер | Где | alt | Подпись |
+|---|---|---|---|---|---|
+| 1 | `boy-festive-costume-slide-paddington-park.jpg` | 800×1200 | Первый экран (`ppb-hero__photo`, `itemprop="image"`) | `Boy in a festive costume and crown sliding down a wooden slide at Paddington Park, Arjan` | — |
+| 2 | `boy-with-santa-paddington-park.jpg` | 900×1200 | «Why the holidays feel different», после абзаца про подарки, одиночное | `Boy standing with Santa during a festive visit at Paddington Park` | Waiting for something exciting is part of learning about time |
+| 3 | `parents-toddler-playdough-visit-paddington-park.jpg` | 900×1200 | «Starting nursery in the new year», одиночное | `Parents playing with playdough alongside their toddler during a visit to Paddington Park` | A visit is the best way to see a day at Paddington Park |
+| og | `holiday-routines-paddington-park-og.jpg` | 1200×630 | Вкладка «Социальные сети» | — | — |
 
-Фото с Сантой выбрано осознанно: оно про ожидание праздника и подарков, это тема статьи (подтверждено пользователем 21.12). Если для пары не найдётся второго кадра, фото с Сантой ставить одиночным (`max-width:480px`), а мальчика в короне оставить только на первом экране.
+Фото с Сантой выбрано осознанно: оно про ожидание праздника и подарков, это тема статьи (подтверждено пользователем 21.12).
+
+Код одиночного фото (как в статье Screen-Free Childhood):
+```html
+<figure class="ppb-fig" style="max-width:480px;margin-left:auto;margin-right:auto"><img src="[ссылка на фото]" alt="[alt]" loading="lazy" width="900" height="1200"><figcaption>[подпись]</figcaption></figure>
+```
 
 ---
 
@@ -106,7 +110,7 @@ Home / Parent guides / Holiday routines
 
 **Строка `ppb-meta`:** `<time datetime="ГГГГ-ММ-ДД">[дата]</time>` · 4 min read · Paddington Park, Arjan
 
-**Фото `ppb-hero__photo`:** фото 1.
+**Фото `ppb-hero__photo`:** фото 1, `boy-festive-costume-slide-paddington-park.jpg`.
 
 ### 2.3. Оглавление `ppb-toc` — «In this guide»
 
@@ -135,7 +139,7 @@ During the festive break, the sequence a child relies on often disappears. There
 
 And then there are the presents. "When can we open them?" is a big question for someone who can't yet count the days.
 
-[ФОТО-ПАРА · фото 2 + фото 3. Подпись: Waiting for something exciting is part of learning about time.]
+[ФОТО 2 · одиночное. Подпись: Waiting for something exciting is part of learning about time.]
 
 ## Keeping the holidays calm
 [id="calm"]
@@ -165,7 +169,7 @@ Whether your child has been away for a week or the whole break, coming back can 
 
 January is a natural time to start nursery. If you're thinking of joining us, a visit is the best first step: you can see the rooms, meet the team and ask about settling in. Our team helps each child settle gently, at their own pace, so the new routine soon feels like their own.
 
-[ФОТО 4 · одиночное. Подпись: A visit is the best way to see a day at Paddington Park.]
+[ФОТО 3 · одиночное. Подпись: A visit is the best way to see a day at Paddington Park.]
 
 For families nearby, our local guide to choosing a nursery in Arjan and Al Barsha South explains what to compare.
 
