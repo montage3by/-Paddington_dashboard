@@ -40,13 +40,13 @@
 
 ### Факты — откуда
 
-- О саде: paddingtonelc.com (с 2014 года, EYFS, 45 дней – 5 лет, Armada Towers, Cluster P, JLT, ежедневно 8:00–18:00) и пост (родитель рядом в первые дни, знакомство с воспитателем и игрушками).
+- О саде: paddingtonelc.com (с 2014 года, EYFS, 45 дней – 5 лет, Armada Towers, Cluster P, JLT, ежедневно 8:00–18:00; приложение для родителей с питанием, сном, фото и прогрессом — из статьи `/blog/baby-nursery-dubai`) и пост (родитель рядом в первые дни, знакомство с воспитателем и игрушками, «every child is different»).
 - Key person — обязательное требование EYFS statutory framework (gov.uk).
 - Сколько длится адаптация в саду и сколько дней родитель остаётся в группе — **не указано**: на сайте и в посте этого нет. В статье формулировки общие («the first days», «usually a few weeks»).
 
 ### Уточнить у клиента
 
-1. В новой версии текста появились обещания, которых нет в посте и на сайте: «план адаптации подстраиваем под ребёнка, темп и число визитов согласуем с вами», «key person держит вас в курсе и меняет подход», «We agree the plan with you». Подтвердить у сада, что так и работает. Заодно уточнить, сколько обычно длится адаптация и сколько дней родитель в группе.
+1. Обещания про индивидуальный план адаптации («темп и число визитов согласуем с вами», «key person меняет подход», «We agree the plan with you») убраны 21.12: подтверждений на сайте и в посте нет. Вместо них — подтверждённое: «каждый ребёнок в своём темпе» (пост) и приложение для родителей с питанием, сном и фото (paddingtonelc.com). Если сад подтвердит индивидуальный план и длительность адаптации — можно вернуть.
 2. Пост из аккаунта `paddingtonecc` — снят в JLT? (На фото 2 окна украшены к осени и флагами ОАЭ.)
 3. Согласие родителей на фото детей и взрослых на сайте. На фото 2 видны лица родителей.
 
@@ -109,7 +109,7 @@ In the EYFS, the British framework for children from birth to five, every child 
 ## How settling in works at Paddington
 [id="at-paddington"]
 
-At Paddington, settling in is gentle and gradual, with you by your child's side in the first days. We shape the plan around your child, so the pace and the number of visits are agreed with you and adjusted as we go.
+At Paddington, settling in is gentle and gradual, with you by your child's side in the first days. Every child is different, and our team supports each little one at their own pace.
 
 [Нумерованный список `pd-steps`]
 1. **Meet the teacher together.** Your child sees you chatting with their teacher, which helps them trust this new person too.
@@ -117,7 +117,7 @@ At Paddington, settling in is gentle and gradual, with you by your child's side 
 3. **Build trust.** As your child grows more comfortable, you step back a little more.
 4. **Say goodbye with confidence.** When it's time to leave, your child feels secure, and you can feel at ease too.
 
-Some children settle in a few days and others need longer. Your child's key person will keep you updated and adapt the approach if something isn't working.
+Some children settle in a few days and others need longer. Through our parent app, you can see your child's meals, naps and photos during the day, so you always know how they're doing.
 
 [Пара вертикальных фото 2 + 3, подпись «Exploring something new, with a familiar grown-up close by»]
 
@@ -158,10 +158,10 @@ Tears are normal, but you don't have to wait and worry. Speak to your child's ke
 Yes. Tears at drop-off are common in the first weeks. Many children calm down quickly once they're busy playing.
 
 **How long does it take a child to settle in at nursery?**
-It varies. Some children settle within a few days and others need a few weeks. Settling in with a parent nearby usually helps children feel secure sooner, and we adjust the plan to your child.
+It varies. Some children settle within a few days and others need a few weeks. Settling in with a parent nearby usually helps children feel secure sooner, and our team supports each child at their own pace.
 
 **Should I stay with my child during settling in?**
-Usually, yes, at first. Parents stay close in the first days and then step back gradually as the child builds trust with their teacher. We agree the plan with you.
+Usually, yes, at first. Parents stay close in the first days and then step back gradually as the child builds trust with their teacher.
 
 **What if my child is still upset after a few weeks?**
 Talk to the key person. They can share how your child's day is going and suggest changes to the routine or the goodbye.
@@ -214,8 +214,8 @@ We're at Armada Towers, Cluster P, JLT, open daily from 8 AM to 6 PM. Book a tou
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Is it normal for my child to cry at nursery drop-off?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tears at drop-off are common in the first weeks. Many children calm down quickly once they're busy playing." } },
-        { "@type": "Question", "name": "How long does it take a child to settle in at nursery?", "acceptedAnswer": { "@type": "Answer", "text": "It varies. Some children settle within a few days and others need a few weeks. Settling in with a parent nearby usually helps children feel secure sooner, and we adjust the plan to your child." } },
-        { "@type": "Question", "name": "Should I stay with my child during settling in?", "acceptedAnswer": { "@type": "Answer", "text": "Usually, yes, at first. Parents stay close in the first days and then step back gradually as the child builds trust with their teacher. We agree the plan with you." } },
+        { "@type": "Question", "name": "How long does it take a child to settle in at nursery?", "acceptedAnswer": { "@type": "Answer", "text": "It varies. Some children settle within a few days and others need a few weeks. Settling in with a parent nearby usually helps children feel secure sooner, and our team supports each child at their own pace." } },
+        { "@type": "Question", "name": "Should I stay with my child during settling in?", "acceptedAnswer": { "@type": "Answer", "text": "Usually, yes, at first. Parents stay close in the first days and then step back gradually as the child builds trust with their teacher." } },
         { "@type": "Question", "name": "What if my child is still upset after a few weeks?", "acceptedAnswer": { "@type": "Answer", "text": "Talk to the key person. They can share how your child's day is going and suggest changes to the routine or the goodbye." } }
       ]
     },
