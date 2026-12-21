@@ -46,24 +46,26 @@
 
 ### Уточнить у клиента
 
-1. Сколько обычно длится адаптация в JLT и сколько дней родитель находится в группе. Если ответят — добавить в раздел «How settling in works at Paddington».
+1. В новой версии текста появились обещания, которых нет в посте и на сайте: «план адаптации подстраиваем под ребёнка, темп и число визитов согласуем с вами», «key person держит вас в курсе и меняет подход», «We agree the plan with you». Подтвердить у сада, что так и работает. Заодно уточнить, сколько обычно длится адаптация и сколько дней родитель в группе.
 2. Пост из аккаунта `paddingtonecc` — снят в JLT? (На фото 2 окна украшены к осени и флагами ОАЭ.)
 3. Согласие родителей на фото детей и взрослых на сайте. На фото 2 видны лица родителей.
 
 ### Фото
 
-Присланы 21.12 (скриншоты видео). Обрезаны, убраны элементы интерфейса (тёмная рамка, значок звука), слегка подняты резкость и контраст, увеличены. Это не полноценное улучшение нейросетью: исходники низкого разрешения, на крупном экране фото будут мягкими. Для лучшего качества — промт для нейросети из предыдущих задач или исходники съёмки.
+Присланы 21.12 в хорошем качестве (после улучшения). Пропорции исходников сохранены, только уменьшены.
+
+Кто на фото — воспитатели или родители — неизвестно, поэтому alt и подписи нейтральные: «adult», «grown-up», без «teacher» и «parent».
 
 | № | Файл | Размер | Где | alt | Подпись |
 |---|---|---|---|---|---|
-| 1 | `parents-teachers-play-settling-in-jlt.jpg` | 1200×900 | После раздела «Will my child cry?» | `Parents and teachers playing with toddlers during a settling-in session at a nursery in JLT` | In the first days, parents stay close while children explore |
-| 2 | `teacher-toddler-painting-settling-in-jlt.jpg` | 900×1200 | Пара в «How settling in works», слева | `Teacher painting with a toddler at Paddington Nursery JLT` | Подпись одна на пару: Getting to know the teacher, one activity at a time |
-| 3 | `toddler-climbing-teacher-support-jlt.jpg` | 900×1200 | Та же пара, справа | `Toddler climbing a wooden ramp with a teacher's hand nearby` | |
+| 1 | `parents-teachers-play-settling-in-jlt.jpg` | 1200×900 | После раздела «Will my child cry?» | `Adults and toddlers playing together with playdough on the floor at a nursery in JLT` | Little by little, a new place starts to feel familiar |
+| 2 | `teacher-toddler-painting-settling-in-jlt.jpg` | 900×1200 | Пара в «How settling in works», слева | `A toddler painting at a table with an adult sitting beside him` | Подпись одна на пару: Exploring something new, with a familiar grown-up close by |
+| 3 | `toddler-climbing-teacher-support-jlt.jpg` | 900×1200 | Та же пара, справа | `A toddler climbing a wooden ramp with an adult's hand nearby` | |
 | og | `settling-in-nursery-paddington-jlt-og.jpg` | 1200×630 | Вкладка «Социальные сети» | — | — |
 
 Код пары (как в статье «Learning Through Play»):
 ```html
-<figure class="pd-fig"><div style="display:flex;gap:12px;flex-wrap:wrap"><img src="[ссылка на фото 2]" alt="[alt 2]" loading="lazy" width="900" height="1200" style="flex:1 1 240px;width:calc(50% - 6px);height:auto"><img src="[ссылка на фото 3]" alt="[alt 3]" loading="lazy" width="900" height="1200" style="flex:1 1 240px;width:calc(50% - 6px);height:auto"></div><figcaption>Getting to know the teacher, one activity at a time</figcaption></figure>
+<figure class="pd-fig"><div style="display:flex;gap:12px;flex-wrap:wrap"><img src="[ссылка на фото 2]" alt="[alt 2]" loading="lazy" width="900" height="1200" style="flex:1 1 240px;width:calc(50% - 6px);height:auto"><img src="[ссылка на фото 3]" alt="[alt 3]" loading="lazy" width="900" height="1200" style="flex:1 1 240px;width:calc(50% - 6px);height:auto"></div><figcaption>Exploring something new, with a familiar grown-up close by</figcaption></figure>
 ```
 
 ---
@@ -77,7 +79,7 @@
 # Will My Child Cry on the First Day of Nursery? A Gentle Guide to Settling In
 
 [`pd-lead`]
-"Will my child cry on the first day?" It's a question almost every parent asks before nursery starts, and it's a completely natural worry. The good news is that with a gentle, step-by-step settling-in, most children feel at home sooner than their parents expect. Here's what settling in looks like, why some tears are normal and how you can make the first goodbyes easier for both of you.
+"Will my child cry on the first day?" Almost every parent asks this before nursery starts, and it's a natural worry. With a gentle, step-by-step settling-in, many children feel at home sooner than their parents expect. Here is what settling in looks like, why some tears are normal and how to make the first goodbyes easier for both of you.
 
 [`pd-toc`: Contents]
 1. Will my child cry?
@@ -85,52 +87,54 @@
 3. How settling in works at Paddington
 4. Tips for an easier goodbye
 5. Signs your child is settling in
-6. Frequently asked questions
+6. When to talk to your child's key person
+7. Frequently asked questions
 
 ## Will my child cry on the first day?
 [id="cry"]
 
-Some children do, and some don't. Both are normal. Starting nursery is a big change: a new room, new faces and a new routine, often without the person they trust most. Tears at drop-off are a healthy sign of attachment, not a sign that something is wrong.
+Some children do and some don't. Both are normal. Nursery means a new room, new faces and a new routine, often without the person they trust most. Tears at drop-off are common and often reflect a strong bond with you. They don't mean something is wrong.
 
-Many children who cry at the door stop within minutes once they're busy playing. And parents often find the goodbye harder than their child does.
+Many children who cry at the door settle once they get busy playing. Parents often find the goodbye harder than their child does.
 
-[`pd-fig`: фото 1 + подпись «In the first days, parents stay close while children explore»]
+[`pd-fig`: фото 1 + подпись «Little by little, a new place starts to feel familiar»]
 
 ## Why a gentle settling-in matters
 [id="why"]
 
 Children feel safe when they know the people around them. A gradual settling-in gives your child time to build that trust before you step back.
 
-In the EYFS, the British framework for children from birth to five, every child has a **key person**: a member of staff who gets to know them well, supports them through the day and keeps in touch with parents. During settling in, this relationship is what helps your child feel secure.
+In the EYFS, the British framework for children from birth to five, every child is assigned a key person. This is a member of staff who gets to know your child well, supports them through the day and keeps in touch with you. During settling in, this relationship helps your child feel secure.
 
 ## How settling in works at Paddington
 [id="at-paddington"]
 
-At Paddington, we offer a gentle, step-by-step settling-in process, with you by your child's side in the first days.
+At Paddington, settling in is gentle and gradual, with you by your child's side in the first days. We shape the plan around your child, so the pace and the number of visits are agreed with you and adjusted as we go.
 
 [Нумерованный список `pd-steps`]
-1. **Meet the teacher together.** Your child sees you talking and laughing with their teacher, which helps them trust this new person too.
-2. **Explore the room.** Together, you discover the toys, the spaces and the daily routine, at your child's pace.
-3. **Build trust.** As your child grows more comfortable, you step back a little more each time.
-4. **Say goodbye with confidence.** When it's time to leave, your child feels secure, and so do you.
+1. **Meet the teacher together.** Your child sees you chatting with their teacher, which helps them trust this new person too.
+2. **Explore the room.** Together you discover the toys, the spaces and the daily routine at your child's pace.
+3. **Build trust.** As your child grows more comfortable, you step back a little more.
+4. **Say goodbye with confidence.** When it's time to leave, your child feels secure, and you can feel at ease too.
 
-Every child is different. Some settle in a few days, others need a little longer. Our team supports each little one with care, comfort and patience, and keeps you updated along the way.
+Some children settle in a few days and others need longer. Your child's key person will keep you updated and adapt the approach if something isn't working.
 
-[Пара вертикальных фото 2 + 3, подпись «Getting to know the teacher, one activity at a time»]
+[Пара вертикальных фото 2 + 3, подпись «Exploring something new, with a familiar grown-up close by»]
 
 ## Tips for an easier goodbye
 [id="tips"]
 
 [`pd-check`]
 - **Talk about nursery beforehand.** Keep it positive and simple: who they'll meet and what they'll play with.
+- **Practise short separations.** Time with a grandparent or another trusted adult helps your child learn that you always come back.
 - **Keep goodbyes short and warm.** A hug, a clear "I'll be back after snack" and a confident exit work better than a long goodbye.
-- **Don't sneak away.** Always say goodbye, even if it brings a few tears. It builds trust.
+- **Don't sneak away.** Always say goodbye, even if it brings tears. It builds trust.
 - **Bring a comfort item.** A favourite toy or a family photo can help in the first weeks.
 - **Be consistent.** Regular days and drop-off times help children know what to expect.
-- **Look after yourself too.** Your child picks up on your feelings, so a calm goodbye helps you both.
+- **Look after yourself too.** Your child picks up on how you feel, so a calm goodbye helps.
 
 [`pd-note`]
-**Tip:** ask the nursery to send you a quick message or photo once your child has settled. It makes the first mornings much easier for parents.
+**Tip:** ask the nursery to send you a quick message or photo once your child has settled. It makes the first mornings much easier.
 
 ## Signs your child is settling in
 [id="signs"]
@@ -140,24 +144,32 @@ Every child is different. Some settle in a few days, others need a little longer
 - They eat, nap and play at nursery.
 - They're happy to see you at pick-up and keen to go back.
 
-It's also normal for a child to settle well and then have a wobble a few weeks later, after a holiday or illness. A little extra reassurance usually helps.
+A child who has settled well can still have a wobble a few weeks later, for example after a holiday or an illness. A little extra reassurance usually helps.
+
+## When to talk to your child's key person
+[id="talk"]
+
+Tears are normal, but you don't have to wait and worry. Speak to your child's key person if your child stays very distressed for a long time, refuses to eat or sleep at nursery, or seems unhappy at home as well. Together you can adjust the settling-in plan, and small changes often make a big difference.
 
 ## Frequently asked questions
 [id="faq"; `pd-faq`]
 
 **Is it normal for my child to cry at nursery drop-off?**
-Yes. Tears at drop-off are common in the first weeks and show a healthy attachment to you. Most children calm down quickly once they're busy playing.
+Yes. Tears at drop-off are common in the first weeks. Many children calm down quickly once they're busy playing.
 
 **How long does it take a child to settle in at nursery?**
-Every child is different. Some settle within a few days, while others need a few weeks. A gradual settling-in with a parent nearby helps children feel secure faster.
+It varies. Some children settle within a few days and others need a few weeks. Settling in with a parent nearby usually helps children feel secure sooner, and we adjust the plan to your child.
 
 **Should I stay with my child during settling in?**
-In a gentle settling-in, parents usually stay close in the first days, then step back gradually as the child builds trust with their teacher.
+Usually, yes, at first. Parents stay close in the first days and then step back gradually as the child builds trust with their teacher. We agree the plan with you.
+
+**What if my child is still upset after a few weeks?**
+Talk to the key person. They can share how your child's day is going and suggest changes to the routine or the goodbye.
 
 ## A gentle start at Paddington Nursery JLT
 [id="visit"; блок `pd-final`]
 
-Paddington Nursery in JLT has followed the EYFS since 2014, caring for children from 45 days to five years. If you're looking for a British nursery in Dubai with a gentle, personal approach to settling in, come and meet our team. For babies, our baby nursery guide explains what the first weeks look like.
+Paddington Nursery in JLT has worked to the EYFS since 2014, caring for children from 45 days to five years. If you're looking for a British nursery in Dubai with a gentle, personal approach to settling in, come and meet our team. For babies, our baby nursery guide explains what the first weeks look like.
 
 We're at Armada Towers, Cluster P, JLT, open daily from 8 AM to 6 PM. Book a tour and meet our team.
 
@@ -201,9 +213,10 @@ We're at Armada Towers, Cluster P, JLT, open daily from 8 AM to 6 PM. Book a tou
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Is it normal for my child to cry at nursery drop-off?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tears at drop-off are common in the first weeks and show a healthy attachment to you. Most children calm down quickly once they're busy playing." } },
-        { "@type": "Question", "name": "How long does it take a child to settle in at nursery?", "acceptedAnswer": { "@type": "Answer", "text": "Every child is different. Some settle within a few days, while others need a few weeks. A gradual settling-in with a parent nearby helps children feel secure faster." } },
-        { "@type": "Question", "name": "Should I stay with my child during settling in?", "acceptedAnswer": { "@type": "Answer", "text": "In a gentle settling-in, parents usually stay close in the first days, then step back gradually as the child builds trust with their teacher." } }
+        { "@type": "Question", "name": "Is it normal for my child to cry at nursery drop-off?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tears at drop-off are common in the first weeks. Many children calm down quickly once they're busy playing." } },
+        { "@type": "Question", "name": "How long does it take a child to settle in at nursery?", "acceptedAnswer": { "@type": "Answer", "text": "It varies. Some children settle within a few days and others need a few weeks. Settling in with a parent nearby usually helps children feel secure sooner, and we adjust the plan to your child." } },
+        { "@type": "Question", "name": "Should I stay with my child during settling in?", "acceptedAnswer": { "@type": "Answer", "text": "Usually, yes, at first. Parents stay close in the first days and then step back gradually as the child builds trust with their teacher. We agree the plan with you." } },
+        { "@type": "Question", "name": "What if my child is still upset after a few weeks?", "acceptedAnswer": { "@type": "Answer", "text": "Talk to the key person. They can share how your child's day is going and suggest changes to the routine or the goodbye." } }
       ]
     },
     {
